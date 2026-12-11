@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eint Sandi Aung</title>
+<meta name="description" content="Eint Sandi Aung, AI security researcher at NICT, Tokyo. Research on LLM red-teaming, agent security and safety evaluation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f4f8);--soft:light-dark(#3b5560,#9fbdc8);--panel:light-dark(#ffffff,#0b2f3d);--line:light-dark(#b9dbe6,#174556);--pink:#ff2e7e;--pinkink:light-dark(#c2185b,#ff6fa3);--s1:light-dark(#dff1f7,#06222e);--s2:light-dark(#eaf6fa,#082936);--s3:light-dark(#d3ebf3,#0a2f3e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px)}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg);padding:0 max(5vw,16px)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px 0}
+.brand{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:20px;text-decoration:none;margin-right:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.top nav a{text-decoration:none;color:color-mix(in srgb,var(--bg) 75%,var(--ink));font-weight:500;padding:6px 0}
+.top nav a:hover,.top nav a:focus-visible{color:var(--bg)}
+.draft{background:var(--ink);color:var(--bg);font-size:14px;padding:8px max(5vw,16px);text-align:center}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#about">Eint Sandi Aung</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#research">Research</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--s1)}
+.hero .wrap{display:grid;gap:clamp(20px,3vw,36px)}
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 48px;align-items:end}
+.hero h1{font-size:clamp(48px,7vw,84px)}
+.role{font-size:clamp(18px,1.8vw,21px);margin:14px 0 0;max-width:34em}
+.aff{color:var(--soft);font-size:15px;margin:0}
+.aff b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--pink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:16px 48px;padding-top:clamp(12px,2vw,24px);align-items:start}
+.bio p{margin:0 0 14px;max-width:44em;font-size:17px;text-align:justify;hyphens:auto}
+.side{display:grid;gap:20px;align-content:start}
+.photo{width:220px;height:220px;object-fit:cover;border-radius:14px;display:block}
+@media(max-width:760px){.intro,.bio{grid-template-columns:minmax(0,1fr)}.photo{width:160px;height:160px}}
+</style>
+<section class="band hero" id="about"><div class="wrap">
+  <div class="intro">
+    <div>
+      <h1>Eint Sandi Aung</h1>
+      <p class="role">AI security researcher.</p>
+      <p class="role">Research areas: adversarial robustness, LLM safety evaluation and red-teaming methodology.</p>
+    </div>
+    <div>
+      <p class="aff"><b>Fixed-term Researcher</b>, Center for Research on AI Security and Technology Evolution (CREATE), Cybersecurity Research Institute, NICT, Tokyo</p>
+      <p class="aff" lang="ja">国立研究開発法人情報通信研究機構 (National Institute of Information and Communications Technology)</p>
+      <div class="cta"><a class="btn main" href="#contact">Contact</a><a class="btn" href="#publications">Publications</a></div>
+    </div>
+  </div>
+  <div class="bio">
+    <div class="side">
+      <h2>About</h2>
+      <img class="photo" src="profile_photo.jpg" alt="Eint Sandi Aung" width="220" height="220">
+    </div>
+    <div>
+      <p>Since September 2025, Eint Sandi Aung has been a Fixed-term Researcher at the Center for Research on AI Security and Technology Evolution (CREATE), Cybersecurity Research Institute, National Institute of Information and Communications Technology (NICT), based at the NICT Innovation Center in Nihonbashi, Tokyo. Research focuses on AI security: adversarial robustness, safety evaluation of large language models (LLMs) and red-teaming methodology.</p>
+      <p>Eint Sandi Aung received a PhD from the Department of Computer Science and Communications Engineering, Graduate School of Fundamental Science and Engineering, Waseda University, in March 2025, with a thesis on phishing URL detection under the supervision of Prof. Hayato Yamana. From December 2022 to March 2025, Eint Sandi Aung was a Research Associate at Waseda University, working on web security research and supervising junior students, and earlier held research and teaching assistant positions in the Yamana Lab from 2019.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.res{background:var(--s2);border-block:1px solid var(--line)}
+.lead{color:var(--soft);max-width:42em;margin:12px 0 28px;font-size:17px}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+.theme{border-top:2px solid var(--ink);padding-top:16px}
+.theme h3{font-size:22px;margin-bottom:8px}
+.theme p{margin:0 0 12px;text-align:justify;hyphens:auto}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.tags li{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--bg);color:var(--ink)}
+.pubs{margin-top:clamp(40px,5vw,64px)}
+.pubs h3{font-size:19px;margin:28px 0 8px;color:var(--soft)}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{display:grid;grid-template-columns:3.5em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.py{font-family:"Space Grotesk",sans-serif;font-weight:600;color:var(--pinkink)}
+.pt{margin:0;font-weight:600;font-size:17px;line-height:1.35}
+.pa,.pv{margin:2px 0 0;font-size:15px;color:var(--soft)}
+.pa b{color:var(--ink)}
+.pv a{color:var(--pinkink);font-weight:500}
+@media(max-width:680px){.themes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band res" id="research"><div class="wrap">
+  <h2>Research themes</h2>
+    <div class="themes">
+    <article class="theme"><h3>QDAM: Quality-Diversity Adversarial Mutation</h3><p>A red-teaming pipeline for LLM safety evaluation. QDAM extends the RainbowPlus framework and uses a MAP-Elites quality-diversity archive to generate diverse adversarial prompts across risk categories, attack styles, and encoding or code-switching variants, with an adaptive, judge-driven descriptor-selection mechanism. Presented at IEEE DSC 2026.</p><ul class="tags"><li>Red-teaming</li><li>Quality-diversity</li><li>LLM safety evaluation</li></ul></article>
+    <article class="theme"><h3>Phishing URL detection</h3><p>Doctoral research on URL-based phishing detection: SegURLizer, a tokenizer that splits URLs into meaningful words, and dataset-independent NLP features, combined in the hybrid deep learning model PhiSN, with an explainable Chrome extension built on SHAP.</p><ul class="tags"><li>Web security</li><li>Phishing detection</li><li>Explainable AI</li></ul></article>
+  </div>
+
+  <div class="pubs" id="publications">
+    <h2>Publications</h2>
+    <h3>Journal</h3>
+    <ol class="plist">
+      <li><span class="py">2024</span><div><p class="pt">PhiSN: Phishing URL Detection using Segmentation and NLP Features</p><p class="pa"><b>E. S. Aung</b> and H. Yamana</p><p class="pv"><i>Journal of Information Processing</i>, IPSJ, Vol. 32, pp. 973–989. <a href="https://doi.org/10.2197/ipsjjip.32.973">DOI</a></p></div></li>
+    </ol>
+    <h3>International conferences</h3>
+    <ol class="plist">
+      <li><span class="py">2026</span><div><p class="pt">QDAM: Quality-Diversity Adversarial Prompt Mutation for Encoding- and Code-Switch-Aware Red Teaming</p><p class="pa"><b>E. S. Aung</b> and T. Takahashi</p><p class="pv">IEEE Conference on Dependable and Secure Computing (DSC 2026), New York, USA.</p></div></li>
+      <li><span class="py">2023</span><div><p class="pt">Two-stage fine-tuning for low-resource English-based creole with pre-trained LLMs</p><p class="pa">S. H. Amanda Tan, <b>E. S. Aung</b> and H. Yamana</p><p class="pv">IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE), pp. 1–6.</p></div></li>
+      <li><span class="py">2022</span><div><p class="pt">Hybrid phishing URL detection using segmented word embedding</p><p class="pa"><b>E. S. Aung</b> and H. Yamana</p><p class="pv">Information Integration and Web Intelligence (iiWAS), Springer LNCS Vol. 13635, pp. 507–518. <a href="https://doi.org/10.1007/978-3-031-21047-1_46">DOI</a></p></div></li>
+      <li><span class="py">2021</span><div><p class="pt">Segmentation-based phishing URL detection (short paper)</p><p class="pa"><b>E. S. Aung</b> and H. Yamana</p><p class="pv">IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology (WI-IAT), ACM, pp. 550–556. <a href="https://doi.org/10.1145/3486622.3493983">DOI</a></p></div></li>
+      <li><span class="py">2019</span><div><p class="pt">URL-based phishing detection using the entropy of non-alphanumeric characters</p><p class="pa"><b>E. S. Aung</b> and H. Yamana</p><p class="pv">21st International Conference on Information Integration and Web-based Applications &amp; Services (iiWAS), ACM, pp. 385–392. <a href="https://doi.org/10.1145/3366030.3366064">DOI</a></p></div></li>
+    </ol>
+    <h3>Domestic conferences (Japan)</h3>
+    <ol class="plist">
+      <li><span class="py">2024</span><div><p class="pt">Explainable phishing URL detection: browser extension</p><p class="pa"><b>E. S. Aung</b> and H. Yamana</p><p class="pv">Computer Security Symposium (CSS), IPSJ, pp. 1064–1071. <a href="http://id.nii.ac.jp/1001/00240769/">IPSJ</a></p></div></li>
+      <li><span class="py">2021</span><div><p class="pt">Phishing URL detection using information-rich domain and path features</p><p class="pa"><b>E. S. Aung</b> and H. Yamana</p><p class="pv">Data Engineering and Information Management (DEIM), IEICE/IPSJ/DBSJ.</p></div></li>
+      <li><span class="py">2020</span><div><p class="pt">Malicious URL detection: a survey</p><p class="pa"><b>E. S. Aung</b> and H. Yamana</p><p class="pv">Data Engineering and Information Management (DEIM), IEICE/IPSJ/DBSJ.</p></div></li>
+      <li><span class="py">2019</span><div><p class="pt">A survey of URL-based phishing detection</p><p class="pa"><b>E. S. Aung</b>, C. T. Zan and H. Yamana</p><p class="pv">Data Engineering and Information Management (DEIM), IEICE/IPSJ/DBSJ.</p></div></li>
+    </ol>
+    <h3>Doctoral thesis</h3>
+    <ol class="plist">
+      <li><span class="py">2025</span><div><p class="pt">PhiSN: Phishing URL Detection using Segmentation and NLP Features</p><p class="pa"><b>E. S. Aung</b></p><p class="pv">PhD thesis, Graduate School of Fundamental Science and Engineering, Waseda University.</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<style>
+#career{background:var(--s3)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:28px}
+.cols h3{font-size:21px;margin-bottom:6px}
+.tl{list-style:none;margin:18px 0 0;padding:0}
+.tl li{position:relative;border-left:2px solid var(--line);padding:0 0 26px 26px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;top:5px;left:-8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
+.tl li.now::before{background:var(--pink);border-color:var(--pink)}
+.tl .yr{font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:15px;color:var(--pinkink);white-space:nowrap}
+.tl h4{font-family:"Space Grotesk",sans-serif;font-size:18px;font-weight:600;margin:2px 0 2px;letter-spacing:-.01em}
+.tl .org{margin:0;font-weight:500}
+.tl p{margin:4px 0 0;color:var(--soft);font-size:15px}
+@media(max-width:680px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="career"><div class="wrap">
+  <h2>Career</h2>
+  <div class="cols">
+    <div>
+      <h3>Work experience</h3>
+      <ol class="tl">
+        <li class="now"><div class="yr">Sep 2025 – present</div><h4>Fixed-term Researcher</h4><p class="org">NICT, Cybersecurity Research Institute, Center for Research on AI Security and Technology Evolution (CREATE), Tokyo</p><p>AI security research and development: adversarial robustness, LLM safety evaluation and red-teaming methodology.</p></li>
+        <li><div class="yr">Dec 2022 – Mar 2025</div><h4>Research Associate</h4><p class="org">Yamana Lab, Waseda University, Tokyo</p><p>Web security research; supervision of junior students.</p></li>
+        <li><div class="yr">Sep 2022 – Nov 2022</div><h4>Research Assistant</h4><p class="org">Yamana Lab, Waseda University, Tokyo</p></li>
+        <li><div class="yr">Sep 2021 – Sep 2022</div><h4>Researcher</h4><p class="org">Yamana Lab, Waseda University, Tokyo</p><p>Research on phishing URL detection enhancement, supported by the Japan Science and Technology Agency (JST) program Support for Pioneering Research Initiated by the Next Generation (W-SPRING).</p></li>
+        <li><div class="yr">Apr 2020 – Sep 2021</div><h4>Research Assistant and Research Support Staff</h4><p class="org">Yamana Lab, Waseda University, Tokyo</p></li>
+        <li><div class="yr">Sep 2019 – Feb 2021</div><h4>Teaching Assistant</h4><p class="org">Yamana Lab, Waseda University, Tokyo</p></li>
+      </ol>
+    </div>
+    <div>
+      <h3>Education</h3>
+      <ol class="tl">
+        <li><div class="yr">2025</div><h4>PhD</h4><p class="org">Waseda University, Graduate School of Fundamental Science and Engineering, Department of Computer Science and Communications Engineering</p><p>PhiSN: Phishing URL Detection using Segmentation and NLP Features. Supervisor: Prof. Hayato Yamana. March 2025.</p></li>
+        <li><div class="yr">2019</div><h4>Master's degree</h4><p class="org">Waseda University, Graduate School of Fundamental Science and Engineering, Department of Computer Science and Communications Engineering</p></li>
+      </ol>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.collab{background:var(--ink);color:var(--bg)}
+.collab .wrap{display:grid;gap:20px;justify-items:start}
+.collab .lead{color:color-mix(in srgb,var(--bg) 78%,var(--ink))}
+.open{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.open li{padding-left:22px;position:relative}
+.open li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:2px;background:var(--pink)}
+.card{border:1px solid color-mix(in srgb,var(--bg) 30%,var(--ink));border-radius:14px;padding:22px;max-width:100%}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{margin:0 0 14px}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{font-size:15px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--bg);color:var(--ink)}
+.links a:hover{background:var(--pink);color:#fff}
+.links span{display:inline-flex;align-items:center;min-height:44px;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--bg) 35%,var(--ink));opacity:.75}
+@media(max-width:760px){.collab .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band collab" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact</h2>
+  </div>
+  <div class="card">
+    <p>NICT Innovation Center<br>Nihonbashi, Tokyo, Japan</p>
+    <div class="links"><a href="https://scholar.google.com/citations?user=ugnk7vkAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0003-4017-1253">ORCID</a><a href="https://www.linkedin.com/in/eint-sandi-a-6989a5103/">LinkedIn</a><a href="mailto:eintsandi.aung@nict.go.jp">Email</a></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:color-mix(in srgb,var(--bg) 70%,var(--ink));border-top:1px solid color-mix(in srgb,var(--bg) 20%,var(--ink));font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer a{color:var(--bg)}
+</style>
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>Last updated on December, 2026</span><a href="#about">Back to top</a></div></footer>
+
+</body>
+</html>
